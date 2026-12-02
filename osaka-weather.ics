@@ -8,40 +8,8 @@ X-WR-TIMEZONE:Asia/Tokyo
 REFRESH-INTERVAL;VALUE=DURATION:PT12H
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:osaka-weather-2026-11-16@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
-DTSTART;VALUE=DATE:20261116
-DTEND;VALUE=DATE:20261117
-SUMMARY:☁️ 18°C～11°C
-DESCRIPTION:☁️ くもり（大阪市）\n🌡️ 気温：最高 1
- 8°C ／ 最低 11°C\n🧍 体感温度：16°C～11°C\n🌧️ 降
- 水確率：—\n💧 湿度（日平均）：73%\n💨 最大風速
- ：17 km/h\n☀️ UV指数（最大）：—\n🌅 日の出：06:32
-  ／ 日の入り：16:52\n🌓 月相：上弦 ／ 月齢：約 7.3 
- 日 ／ 照明率：約 50%\n🌡️ 気圧（海面更正・日平
- 均）：1018 hPa\n\nデータ：Open-Meteo（過去の再解析デ
- ータ）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:osaka-weather-2026-11-17@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
-DTSTART;VALUE=DATE:20261117
-DTEND;VALUE=DATE:20261118
-SUMMARY:🌦️ 19°C～9°C
-DESCRIPTION:🌦️ 弱い雨（大阪市）\n🌡️ 気温：最高 
- 19°C ／ 最低 9°C\n🧍 体感温度：19°C～8°C\n🌧️ 降
- 水確率：—\n💧 湿度（日平均）：83%\n💨 最大風速
- ：11 km/h\n☀️ UV指数（最大）：—\n🌅 日の出：06:33
-  ／ 日の入り：16:52\n🌓 月相：満ちていく月 ／ 月
- 齢：約 8.3 日 ／ 照明率：約 60%\n🌡️ 気圧（海面更
- 正・日平均）：1019 hPa\n\nデータ：Open-Meteo（過去の
- 再解析データ）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:osaka-weather-2026-11-18@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:🌦️ 18°C～11°C
@@ -57,7 +25,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-19@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261119
 DTEND;VALUE=DATE:20261120
 SUMMARY:⛅ 14°C～9°C
@@ -73,7 +41,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-20@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:☁️ 12°C～8°C
@@ -89,7 +57,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-21@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
 SUMMARY:🌤️ 11°C～6°C
@@ -105,7 +73,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-22@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
 SUMMARY:⛅ 12°C～4°C
@@ -121,7 +89,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-23@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:☁️ 12°C～2°C
@@ -137,7 +105,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-24@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261124
 DTEND;VALUE=DATE:20261125
 SUMMARY:🌧️ 13°C～8°C
@@ -153,7 +121,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-25@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20261126
 SUMMARY:🌤️ 12°C～5°C
@@ -169,39 +137,39 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-26@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261126
 DTEND;VALUE=DATE:20261127
-SUMMARY:⛅ 14°C～5°C
-DESCRIPTION:⛅ 晴れ時々くもり（大阪市）\n🌡️ 気温
- ：最高 14°C ／ 最低 5°C\n🧍 体感温度：12°C～3°C\n
- 🌧️ 降水確率：0%\n💧 湿度（日平均）：72%\n💨 最
- 大風速：7 km/h\n☀️ UV指数（最大）：3.0\n🌅 日の出
- ：06:41 ／ 日の入り：16:48\n🌓 月相：欠けていく月 
- ／ 月齢：約 17.3 日 ／ 照明率：約 93%\n🌡️ 気圧（
- 海面更正・日平均）：1025 hPa\n\nデータ：Open-Meteo（
- 直近のモデルデータ）
+SUMMARY:☁️ 13°C～3°C
+DESCRIPTION:☁️ くもり（大阪市）\n🌡️ 気温：最高 1
+ 3°C ／ 最低 3°C\n🧍 体感温度：12°C～0°C\n🌧️ 降
+ 水確率：—\n💧 湿度（日平均）：82%\n💨 最大風速
+ ：8 km/h\n☀️ UV指数（最大）：—\n🌅 日の出：06:41 
+ ／ 日の入り：16:48\n🌓 月相：欠けていく月 ／ 月齢
+ ：約 17.3 日 ／ 照明率：約 93%\n🌡️ 気圧（海面更
+ 正・日平均）：1025 hPa\n\nデータ：Open-Meteo（過去の
+ 再解析データ）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-27@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261127
 DTEND;VALUE=DATE:20261128
-SUMMARY:🌦️ 17°C～8°C
+SUMMARY:🌦️ 18°C～7°C
 DESCRIPTION:🌦️ 弱い霧雨（大阪市）\n🌡️ 気温：最
- 高 17°C ／ 最低 8°C\n🧍 体感温度：16°C～7°C\n🌧️ 
- 降水確率：86%\n💧 湿度（日平均）：78%\n💨 最大風
- 速：5 km/h\n☀️ UV指数（最大）：3.7\n🌅 日の出：06:
- 42 ／ 日の入り：16:48\n🌓 月相：欠けていく月 ／ 月
- 齢：約 18.3 日 ／ 照明率：約 86%\n🌡️ 気圧（海面
- 更正・日平均）：1021 hPa\n\nデータ：Open-Meteo（直近
- のモデルデータ）
+ 高 18°C ／ 最低 7°C\n🧍 体感温度：18°C～5°C\n🌧️ 
+ 降水確率：—\n💧 湿度（日平均）：80%\n💨 最大風
+ 速：10 km/h\n☀️ UV指数（最大）：—\n🌅 日の出：06
+ :42 ／ 日の入り：16:47\n🌓 月相：欠けていく月 ／ 
+ 月齢：約 18.3 日 ／ 照明率：約 86%\n🌡️ 気圧（海
+ 面更正・日平均）：1021 hPa\n\nデータ：Open-Meteo（過
+ 去の再解析データ）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-28@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
 SUMMARY:🌧️ 18°C～9°C
@@ -217,7 +185,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-29@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:⛅ 11°C～8°C
@@ -233,7 +201,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-11-30@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:🌤️ 15°C～5°C
@@ -249,252 +217,284 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-01@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:☁️ 19°C～7°C
 DESCRIPTION:☁️ くもり（大阪市）\n🌡️ 気温：最高 1
  9°C ／ 最低 7°C\n🧍 体感温度：18°C～6°C\n🌧️ 降
- 水確率：0%\n💧 湿度（日平均）：86%\n💨 最大風速
+ 水確率：0%\n💧 湿度（日平均）：85%\n💨 最大風速
  ：9 km/h\n☀️ UV指数（最大）：3.5\n🌅 日の出：06:46 
  ／ 日の入り：16:47\n🌓 月相：下弦 ／ 月齢：約 22.3 
  日 ／ 照明率：約 48%\n🌡️ 気圧（海面更正・日平
- 均）：1027 hPa\n\nデータ：Open-Meteo（天気予報）
+ 均）：1027 hPa\n\nデータ：Open-Meteo（直近のモデルデ
+ ータ）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-02@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
-SUMMARY:🌤️ 19°C～10°C
-DESCRIPTION:🌤️ 晴れ（大阪市）\n🌡️ 気温：最高 19
- °C ／ 最低 10°C\n🧍 体感温度：19°C～9°C\n🌧️ 降
- 水確率：0%\n💧 湿度（日平均）：84%\n💨 最大風速
- ：5 km/h\n☀️ UV指数（最大）：3.5\n🌅 日の出：06:47 
+SUMMARY:☁️ 18°C～9°C
+DESCRIPTION:☁️ くもり（大阪市）\n🌡️ 気温：最高 1
+ 8°C ／ 最低 9°C\n🧍 体感温度：18°C～8°C\n🌧️ 降
+ 水確率：0%\n💧 湿度（日平均）：90%\n💨 最大風速
+ ：6 km/h\n☀️ UV指数（最大）：3.5\n🌅 日の出：06:47 
  ／ 日の入り：16:47\n🌓 月相：有明月 ／ 月齢：約 23
  .3 日 ／ 照明率：約 37%\n🌡️ 気圧（海面更正・日
- 平均）：1029 hPa\n\nデータ：Open-Meteo（天気予報）
+ 平均）：1029 hPa\n\nデータ：Open-Meteo（直近のモデル
+ データ）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-03@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:🌦️ 17°C～12°C
-DESCRIPTION:🌦️ 弱い霧雨（大阪市）\n🌡️ 気温：最
- 高 17°C ／ 最低 12°C\n🧍 体感温度：17°C～11°C\n🌧
- ️ 降水確率：56%\n💧 湿度（日平均）：86%\n💨 最大
- 風速：9 km/h\n☀️ UV指数（最大）：1.6\n🌅 日の出：
- 06:48 ／ 日の入り：16:46\n🌓 月相：有明月 ／ 月齢：
- 約 24.3 日 ／ 照明率：約 27%\n🌡️ 気圧（海面更正
- ・日平均）：1021 hPa\n\nデータ：Open-Meteo（天気予報
- ）
+SUMMARY:🌦️ 18°C～11°C
+DESCRIPTION:🌦️ 霧雨（大阪市）\n🌡️ 気温：最高 18
+ °C ／ 最低 11°C\n🧍 体感温度：19°C～10°C\n🌧️ 降
+ 水確率：92%\n💧 湿度（日平均）：87%\n💨 最大風速
+ ：10 km/h\n☀️ UV指数（最大）：2.5\n🌅 日の出：06:48
+  ／ 日の入り：16:46\n🌓 月相：有明月 ／ 月齢：約 2
+ 4.3 日 ／ 照明率：約 27%\n🌡️ 気圧（海面更正・日
+ 平均）：1021 hPa\n\nデータ：Open-Meteo（天気予報）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-04@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:⛅ 15°C～7°C
-DESCRIPTION:⛅ 晴れ時々くもり（大阪市）\n🌡️ 気温
- ：最高 15°C ／ 最低 7°C\n🧍 体感温度：14°C～6°C\n
- 🌧️ 降水確率：29%\n💧 湿度（日平均）：72%\n💨 
- 最大風速：10 km/h\n☀️ UV指数（最大）：3.5\n🌅 日
- の出：06:49 ／ 日の入り：16:46\n🌓 月相：有明月 ／ 
- 月齢：約 25.3 日 ／ 照明率：約 19%\n🌡️ 気圧（海
- 面更正・日平均）：1023 hPa\n\nデータ：Open-Meteo（天
- 気予報）
+SUMMARY:🌤️ 15°C～9°C
+DESCRIPTION:🌤️ 晴れ（大阪市）\n🌡️ 気温：最高 15
+ °C ／ 最低 9°C\n🧍 体感温度：13°C～8°C\n🌧️ 降水
+ 確率：22%\n💧 湿度（日平均）：66%\n💨 最大風速：1
+ 0 km/h\n☀️ UV指数（最大）：3.5\n🌅 日の出：06:49 ／
+  日の入り：16:46\n🌓 月相：有明月 ／ 月齢：約 25.3 
+ 日 ／ 照明率：約 19%\n🌡️ 気圧（海面更正・日平
+ 均）：1024 hPa\n\nデータ：Open-Meteo（天気予報）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-05@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
-SUMMARY:🌦️ 17°C～6°C
-DESCRIPTION:🌦️ 弱い霧雨（大阪市）\n🌡️ 気温：最
- 高 17°C ／ 最低 6°C\n🧍 体感温度：16°C～3°C\n🌧️ 
- 降水確率：10%\n💧 湿度（日平均）：82%\n💨 最大風
- 速：7 km/h\n☀️ UV指数（最大）：3.1\n🌅 日の出：06:
- 49 ／ 日の入り：16:46\n🌓 月相：有明月 ／ 月齢：約
-  26.3 日 ／ 照明率：約 11%\n🌡️ 気圧（海面更正・
- 日平均）：1022 hPa\n\nデータ：Open-Meteo（天気予報）
+SUMMARY:☁️ 16°C～5°C
+DESCRIPTION:☁️ くもり（大阪市）\n🌡️ 気温：最高 1
+ 6°C ／ 最低 5°C\n🧍 体感温度：15°C～2°C\n🌧️ 降
+ 水確率：10%\n💧 湿度（日平均）：83%\n💨 最大風速
+ ：7 km/h\n☀️ UV指数（最大）：3.5\n🌅 日の出：06:49 
+ ／ 日の入り：16:46\n🌓 月相：有明月 ／ 月齢：約 26
+ .3 日 ／ 照明率：約 11%\n🌡️ 気圧（海面更正・日
+ 平均）：1022 hPa\n\nデータ：Open-Meteo（天気予報）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-06@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-SUMMARY:⛈️ 21°C～11°C
-DESCRIPTION:⛈️ ひょうを伴う雷雨（大阪市）\n🌡️ 
- 気温：最高 21°C ／ 最低 11°C\n🧍 体感温度：21°C～1
- 0°C\n🌧️ 降水確率：69%\n💧 湿度（日平均）：95%\n
- 💨 最大風速：18 km/h\n☀️ UV指数（最大）：1.4\n🌅 
- 日の出：06:50 ／ 日の入り：16:46\n🌓 月相：有明月 
- ／ 月齢：約 27.3 日 ／ 照明率：約 5%\n🌡️ 気圧（
- 海面更正・日平均）：1015 hPa\n\nデータ：Open-Meteo（
- 天気予報）
+SUMMARY:🌦️ 22°C～10°C
+DESCRIPTION:🌦️ 弱いにわか雨（大阪市）\n🌡️ 気温
+ ：最高 22°C ／ 最低 10°C\n🧍 体感温度：22°C～9°C\n
+ 🌧️ 降水確率：88%\n💧 湿度（日平均）：90%\n💨 
+ 最大風速：20 km/h\n☀️ UV指数（最大）：2.8\n🌅 日
+ の出：06:50 ／ 日の入り：16:46\n🌓 月相：有明月 ／ 
+ 月齢：約 27.3 日 ／ 照明率：約 5%\n🌡️ 気圧（海面
+ 更正・日平均）：1015 hPa\n\nデータ：Open-Meteo（天気
+ 予報）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-07@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261207
 DTEND;VALUE=DATE:20261208
-SUMMARY:⛈️ 21°C～16°C
-DESCRIPTION:⛈️ 雷雨（大阪市）\n🌡️ 気温：最高 21°
- C ／ 最低 16°C\n🧍 体感温度：22°C～16°C\n🌧️ 降水
- 確率：91%\n💧 湿度（日平均）：92%\n💨 最大風速：1
- 8 km/h\n☀️ UV指数（最大）：2.6\n🌅 日の出：06:51 ／
-  日の入り：16:46\n🌓 月相：有明月 ／ 月齢：約 28.3 
- 日 ／ 照明率：約 2%\n🌡️ 気圧（海面更正・日平均
- ）：1011 hPa\n\nデータ：Open-Meteo（天気予報）
+SUMMARY:🌧️ 21°C～15°C
+DESCRIPTION:🌧️ にわか雨（大阪市）\n🌡️ 気温：最
+ 高 21°C ／ 最低 15°C\n🧍 体感温度：24°C～16°C\n🌧
+ ️ 降水確率：88%\n💧 湿度（日平均）：94%\n💨 最大
+ 風速：10 km/h\n☀️ UV指数（最大）：3.2\n🌅 日の出
+ ：06:51 ／ 日の入り：16:46\n🌓 月相：有明月 ／ 月齢
+ ：約 28.3 日 ／ 照明率：約 2%\n🌡️ 気圧（海面更正
+ ・日平均）：1013 hPa\n\nデータ：Open-Meteo（天気予報
+ ）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-08@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
-SUMMARY:🌦️ 18°C～11°C
-DESCRIPTION:🌦️ 弱いにわか雨（大阪市）\n🌡️ 気温
- ：最高 18°C ／ 最低 11°C\n🧍 体感温度：18°C～10°C\n
- 🌧️ 降水確率：89%\n💧 湿度（日平均）：79%\n💨 
- 最大風速：14 km/h\n☀️ UV指数（最大）：2.5\n🌅 日
- の出：06:52 ／ 日の入り：16:46\n🌓 月相：新月 ／ 月
- 齢：約 29.3 日 ／ 照明率：約 0%\n🌡️ 気圧（海面更
- 正・日平均）：1013 hPa\n\nデータ：Open-Meteo（天気予
- 報）
+SUMMARY:🌧️ 19°C～14°C
+DESCRIPTION:🌧️ にわか雨（大阪市）\n🌡️ 気温：最
+ 高 19°C ／ 最低 14°C\n🧍 体感温度：20°C～14°C\n🌧
+ ️ 降水確率：73%\n💧 湿度（日平均）：84%\n💨 最大
+ 風速：9 km/h\n☀️ UV指数（最大）：3.1\n🌅 日の出：
+ 06:52 ／ 日の入り：16:46\n🌓 月相：新月 ／ 月齢：約
+  29.3 日 ／ 照明率：約 0%\n🌡️ 気圧（海面更正・日
+ 平均）：1013 hPa\n\nデータ：Open-Meteo（天気予報）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-09@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
-SUMMARY:🌦️ 14°C～10°C
+SUMMARY:🌦️ 15°C～13°C
 DESCRIPTION:🌦️ 弱いにわか雨（大阪市）\n🌡️ 気温
- ：最高 14°C ／ 最低 10°C\n🧍 体感温度：11°C～9°C\n
- 🌧️ 降水確率：40%\n💧 湿度（日平均）：72%\n💨 
- 最大風速：9 km/h\n☀️ UV指数（最大）：0.9\n🌅 日の
+ ：最高 15°C ／ 最低 13°C\n🧍 体感温度：14°C～13°C\n
+ 🌧️ 降水確率：54%\n💧 湿度（日平均）：89%\n💨 
+ 最大風速：7 km/h\n☀️ UV指数（最大）：1.1\n🌅 日の
  出：06:53 ／ 日の入り：16:47\n🌓 月相：新月 ／ 月齢
  ：約 0.8 日 ／ 照明率：約 1%\n🌡️ 気圧（海面更正
- ・日平均）：1022 hPa\n\nデータ：Open-Meteo（天気予報
+ ・日平均）：1015 hPa\n\nデータ：Open-Meteo（天気予報
  ）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-10@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:🌦️ 15°C～10°C
-DESCRIPTION:🌦️ 弱いにわか雨（大阪市）\n🌡️ 気温
- ：最高 15°C ／ 最低 10°C\n🧍 体感温度：16°C～9°C\n
- 🌧️ 降水確率：51%\n💧 湿度（日平均）：89%\n💨 
- 最大風速：14 km/h\n☀️ UV指数（最大）：0.6\n🌅 日
- の出：06:53 ／ 日の入り：16:47\n🌓 月相：三日月～
- 上弦前 ／ 月齢：約 1.8 日 ／ 照明率：約 4%\n🌡️ 
- 気圧（海面更正・日平均）：1016 hPa\n\nデータ：Open-M
- eteo（天気予報）
+SUMMARY:🌦️ 17°C～9°C
+DESCRIPTION:🌦️ 弱い霧雨（大阪市）\n🌡️ 気温：最
+ 高 17°C ／ 最低 9°C\n🧍 体感温度：14°C～9°C\n🌧️ 
+ 降水確率：42%\n💧 湿度（日平均）：80%\n💨 最大風
+ 速：12 km/h\n☀️ UV指数（最大）：0.3\n🌅 日の出：06
+ :53 ／ 日の入り：16:47\n🌓 月相：三日月～上弦前 ／
+  月齢：約 1.8 日 ／ 照明率：約 4%\n🌡️ 気圧（海面
+ 更正・日平均）：1017 hPa\n\nデータ：Open-Meteo（天気
+ 予報）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:osaka-weather-2026-12-11@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
+DTSTAMP:20261202T154953Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
-SUMMARY:☁️ 18°C～10°C
+SUMMARY:⛅ 13°C～7°C
+DESCRIPTION:⛅ 晴れ時々くもり（大阪市）\n🌡️ 気温
+ ：最高 13°C ／ 最低 7°C\n🧍 体感温度：9°C～4°C\n
+ 🌧️ 降水確率：16%\n💧 湿度（日平均）：67%\n💨 
+ 最大風速：10 km/h\n☀️ UV指数（最大）：2.9\n🌅 日
+ の出：06:54 ／ 日の入り：16:47\n🌓 月相：三日月～
+ 上弦前 ／ 月齢：約 2.8 日 ／ 照明率：約 9%\n🌡️ 
+ 気圧（海面更正・日平均）：1026 hPa\n\nデータ：Open-M
+ eteo（天気予報）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osaka-weather-2026-12-12@osaka-weather-calendar
+DTSTAMP:20261202T154953Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:🌦️ 13°C～7°C
+DESCRIPTION:🌦️ 弱いにわか雨（大阪市）\n🌡️ 気温
+ ：最高 13°C ／ 最低 7°C\n🧍 体感温度：10°C～4°C\n
+ 🌧️ 降水確率：52%\n💧 湿度（日平均）：87%\n💨 
+ 最大風速：14 km/h\n☀️ UV指数（最大）：1.6\n🌅 日
+ の出：06:55 ／ 日の入り：16:47\n🌓 月相：三日月～
+ 上弦前 ／ 月齢：約 3.8 日 ／ 照明率：約 16%\n🌡️ 
+ 気圧（海面更正・日平均）：1022 hPa\n\nデータ：Open-M
+ eteo（天気予報）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osaka-weather-2026-12-13@osaka-weather-calendar
+DTSTAMP:20261202T154953Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:🌦️ 17°C～7°C
+DESCRIPTION:🌦️ 弱い霧雨（大阪市）\n🌡️ 気温：最
+ 高 17°C ／ 最低 7°C\n🧍 体感温度：15°C～7°C\n🌧️ 
+ 降水確率：43%\n💧 湿度（日平均）：79%\n💨 最大風
+ 速：7 km/h\n☀️ UV指数（最大）：0.3\n🌅 日の出：06:
+ 55 ／ 日の入り：16:47\n🌓 月相：三日月～上弦前 ／ 
+ 月齢：約 4.8 日 ／ 照明率：約 24%\n🌡️ 気圧（海面
+ 更正・日平均）：1018 hPa\n\nデータ：Open-Meteo（天気
+ 予報）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osaka-weather-2026-12-14@osaka-weather-calendar
+DTSTAMP:20261202T154953Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:☁️ 13°C～6°C
 DESCRIPTION:☁️ くもり（大阪市）\n🌡️ 気温：最高 1
- 8°C ／ 最低 10°C\n🧍 体感温度：17°C～10°C\n🌧️ 降
- 水確率：36%\n💧 湿度（日平均）：80%\n💨 最大風速
- ：7 km/h\n☀️ UV指数（最大）：0.8\n🌅 日の出：06:54 
- ／ 日の入り：16:47\n🌓 月相：三日月～上弦前 ／ 月
- 齢：約 2.8 日 ／ 照明率：約 9%\n🌡️ 気圧（海面更
+ 3°C ／ 最低 6°C\n🧍 体感温度：10°C～4°C\n🌧️ 降
+ 水確率：31%\n💧 湿度（日平均）：73%\n💨 最大風速
+ ：16 km/h\n☀️ UV指数（最大）：0.3\n🌅 日の出：06:56
+  ／ 日の入り：16:48\n🌓 月相：三日月～上弦前 ／ 
+ 月齢：約 5.8 日 ／ 照明率：約 34%\n🌡️ 気圧（海面
+ 更正・日平均）：1024 hPa\n\nデータ：Open-Meteo（天気
+ 予報）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osaka-weather-2026-12-15@osaka-weather-calendar
+DTSTAMP:20261202T154953Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:🌦️ 11°C～5°C
+DESCRIPTION:🌦️ 霧雨（大阪市）\n🌡️ 気温：最高 11
+ °C ／ 最低 5°C\n🧍 体感温度：9°C～3°C\n🌧️ 降水
+ 確率：16%\n💧 湿度（日平均）：78%\n💨 最大風速：1
+ 3 km/h\n☀️ UV指数（最大）：2.7\n🌅 日の出：06:57 ／
+  日の入り：16:48\n🌓 月相：上弦 ／ 月齢：約 6.8 日 
+ ／ 照明率：約 44%\n🌡️ 気圧（海面更正・日平均）
+ ：1025 hPa\n\nデータ：Open-Meteo（天気予報）
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:osaka-weather-2026-12-16@osaka-weather-calendar
+DTSTAMP:20261202T154953Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20261217
+SUMMARY:🌦️ 13°C～6°C
+DESCRIPTION:🌦️ 弱いにわか雨（大阪市）\n🌡️ 気温
+ ：最高 13°C ／ 最低 6°C\n🧍 体感温度：11°C～6°C\n
+ 🌧️ 降水確率：25%\n💧 湿度（日平均）：88%\n💨 
+ 最大風速：16 km/h\n☀️ UV指数（最大）：2.4\n🌅 日
+ の出：06:58 ／ 日の入り：16:48\n🌓 月相：上弦 ／ 月
+ 齢：約 7.8 日 ／ 照明率：約 55%\n🌡️ 気圧（海面更
  正・日平均）：1019 hPa\n\nデータ：Open-Meteo（天気予
  報）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:osaka-weather-2026-12-12@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:☁️ 15°C～10°C
-DESCRIPTION:☁️ くもり（大阪市）\n🌡️ 気温：最高 1
- 5°C ／ 最低 10°C\n🧍 体感温度：14°C～8°C\n🌧️ 降
- 水確率：30%\n💧 湿度（日平均）：84%\n💨 最大風速
- ：6 km/h\n☀️ UV指数（最大）：1.6\n🌅 日の出：06:55 
- ／ 日の入り：16:47\n🌓 月相：三日月～上弦前 ／ 月
- 齢：約 3.8 日 ／ 照明率：約 16%\n🌡️ 気圧（海面更
- 正・日平均）：1021 hPa\n\nデータ：Open-Meteo（天気予
- 報）
+UID:osaka-weather-2026-12-17@osaka-weather-calendar
+DTSTAMP:20261202T154953Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20261218
+SUMMARY:🌧️ 11°C～6°C
+DESCRIPTION:🌧️ 強い霧雨（大阪市）\n🌡️ 気温：最
+ 高 11°C ／ 最低 6°C\n🧍 体感温度：7°C～5°C\n🌧️ 
+ 降水確率：25%\n💧 湿度（日平均）：84%\n💨 最大風
+ 速：29 km/h\n☀️ UV指数（最大）：0.6\n🌅 日の出：06
+ :58 ／ 日の入り：16:49\n🌓 月相：満ちていく月 ／ 
+ 月齢：約 8.8 日 ／ 照明率：約 65%\n🌡️ 気圧（海面
+ 更正・日平均）：1023 hPa\n\nデータ：Open-Meteo（天気
+ 予報）
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:osaka-weather-2026-12-13@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
-DTSTART;VALUE=DATE:20261213
-DTEND;VALUE=DATE:20261214
-SUMMARY:☁️ 14°C～7°C
-DESCRIPTION:☁️ くもり（大阪市）\n🌡️ 気温：最高 1
- 4°C ／ 最低 7°C\n🧍 体感温度：12°C～6°C\n🌧️ 降
- 水確率：31%\n💧 湿度（日平均）：81%\n💨 最大風速
- ：8 km/h\n☀️ UV指数（最大）：2.5\n🌅 日の出：06:55 
- ／ 日の入り：16:47\n🌓 月相：三日月～上弦前 ／ 月
- 齢：約 4.8 日 ／ 照明率：約 24%\n🌡️ 気圧（海面更
- 正・日平均）：1024 hPa\n\nデータ：Open-Meteo（天気予
- 報）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:osaka-weather-2026-12-14@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
-DTSTART;VALUE=DATE:20261214
-DTEND;VALUE=DATE:20261215
-SUMMARY:☁️ 12°C～5°C
-DESCRIPTION:☁️ くもり（大阪市）\n🌡️ 気温：最高 1
- 2°C ／ 最低 5°C\n🧍 体感温度：8°C～3°C\n🌧️ 降水
- 確率：31%\n💧 湿度（日平均）：72%\n💨 最大風速：1
- 4 km/h\n☀️ UV指数（最大）：3.1\n🌅 日の出：06:56 ／
-  日の入り：16:48\n🌓 月相：三日月～上弦前 ／ 月齢
- ：約 5.8 日 ／ 照明率：約 34%\n🌡️ 気圧（海面更正
- ・日平均）：1027 hPa\n\nデータ：Open-Meteo（天気予報
- ）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:osaka-weather-2026-12-15@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
-DTSTART;VALUE=DATE:20261215
-DTEND;VALUE=DATE:20261216
-SUMMARY:☁️ 13°C～4°C
-DESCRIPTION:☁️ くもり（大阪市）\n🌡️ 気温：最高 1
- 3°C ／ 最低 4°C\n🧍 体感温度：10°C～2°C\n🌧️ 降
- 水確率：30%\n💧 湿度（日平均）：66%\n💨 最大風速
- ：8 km/h\n☀️ UV指数（最大）：1.6\n🌅 日の出：06:57 
- ／ 日の入り：16:48\n🌓 月相：上弦 ／ 月齢：約 6.8 
- 日 ／ 照明率：約 44%\n🌡️ 気圧（海面更正・日平
- 均）：1028 hPa\n\nデータ：Open-Meteo（天気予報）
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:osaka-weather-2026-12-16@osaka-weather-calendar
-DTSTAMP:20261201T090743Z
-DTSTART;VALUE=DATE:20261216
-DTEND;VALUE=DATE:20261217
-SUMMARY:🌦️ 10°C～8°C
-DESCRIPTION:🌦️ 霧雨（大阪市）\n🌡️ 気温：最高 10
- °C ／ 最低 8°C\n🧍 体感温度：7°C～5°C\n🌧️ 降水
- 確率：26%\n💧 湿度（日平均）：70%\n💨 最大風速：1
- 5 km/h\n☀️ UV指数（最大）：0.5\n🌅 日の出：06:58 ／
-  日の入り：16:48\n🌓 月相：上弦 ／ 月齢：約 7.8 日 
- ／ 照明率：約 55%\n🌡️ 気圧（海面更正・日平均）
- ：1027 hPa\n\nデータ：Open-Meteo（天気予報）
+UID:osaka-weather-2026-12-18@osaka-weather-calendar
+DTSTAMP:20261202T154953Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:🌡️ —～—
+DESCRIPTION:🌡️ 天気情報（大阪市）\n🌡️ 気温：最
+ 高 — ／ 最低 —\n🧍 体感温度：—\n🌧️ 降水確率
+ ：28%\n💧 湿度（日平均）：79%\n💨 最大風速：—\n
+ ☀️ UV指数（最大）：—\n🌅 日の出：06:59 ／ 日の
+ 入り：16:49\n🌓 月相：満ちていく月 ／ 月齢：約 9.8
+  日 ／ 照明率：約 75%\n🌡️ 気圧（海面更正・日平
+ 均）：1022 hPa\n\nデータ：Open-Meteo（天気予報）
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
